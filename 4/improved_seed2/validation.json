@@ -1,0 +1,13 @@
+{
+  "label": "improved_seed2",
+  "seed": 2,
+  "optimizer": "adam",
+  "model_path": "/kaggle/working/file4_ahcd_improved/improved_seed2/model.keras",
+  "best_epoch": 44,
+  "epochs_run": 56,
+  "train_acc_inference": 0.993172287940979,
+  "val_acc": 0.9816468358039856,
+  "val_loss": 0.16332116723060608,
+  "gap_percentage_points": 1.1525452136993408,
+  "test_evaluated": false
+}

@@ -1,0 +1,119 @@
+{
+  "dataset": "AHCD",
+  "selected_optimizer": "adam",
+  "runs": {
+    "original": [
+      {
+        "label": "original_seed1",
+        "seed": 1,
+        "optimizer": "adam",
+        "model_path": "/kaggle/working/file4_ahcd_improved/original_seed1/model.keras",
+        "best_epoch": 15,
+        "epochs_run": 21,
+        "train_acc_inference": 0.963760495185852,
+        "val_acc": 0.9072420597076416,
+        "val_loss": 0.28249090909957886,
+        "gap_percentage_points": 5.651843547821045,
+        "test_evaluated": true,
+        "test_acc": 0.9208333333333333
+      },
+      {
+        "label": "original_seed2",
+        "seed": 2,
+        "optimizer": "adam",
+        "model_path": "/kaggle/working/file4_ahcd_improved/original_seed2/model.keras",
+        "best_epoch": 30,
+        "epochs_run": 36,
+        "train_acc_inference": 0.9859068393707275,
+        "val_acc": 0.920634925365448,
+        "val_loss": 0.27686604857444763,
+        "gap_percentage_points": 6.527191400527954,
+        "test_evaluated": true,
+        "test_acc": 0.9282738095238096
+      },
+      {
+        "label": "original_seed3",
+        "seed": 3,
+        "optimizer": "adam",
+        "model_path": "/kaggle/working/file4_ahcd_improved/original_seed3/model.keras",
+        "best_epoch": 23,
+        "epochs_run": 29,
+        "train_acc_inference": 0.9808298349380493,
+        "val_acc": 0.9226190447807312,
+        "val_loss": 0.2568584680557251,
+        "gap_percentage_points": 5.8210790157318115,
+        "test_evaluated": true,
+        "test_acc": 0.9294642857142857
+      }
+    ],
+    "improved": [
+      {
+        "label": "improved_seed1",
+        "seed": 1,
+        "optimizer": "adam",
+        "model_path": "/kaggle/working/file4_ahcd_improved/improved_seed1/model.keras",
+        "best_epoch": 29,
+        "epochs_run": 41,
+        "train_acc_inference": 0.9918592572212219,
+        "val_acc": 0.9776785969734192,
+        "val_loss": 0.17382779717445374,
+        "gap_percentage_points": 1.4180660247802734,
+        "test_evaluated": true,
+        "test_acc": 0.9803571428571428
+      },
+      {
+        "label": "improved_seed2",
+        "seed": 2,
+        "optimizer": "adam",
+        "model_path": "/kaggle/working/file4_ahcd_improved/improved_seed2/model.keras",
+        "best_epoch": 44,
+        "epochs_run": 56,
+        "train_acc_inference": 0.993172287940979,
+        "val_acc": 0.9816468358039856,
+        "val_loss": 0.16332116723060608,
+        "gap_percentage_points": 1.1525452136993408,
+        "test_evaluated": true,
+        "test_acc": 0.9803571428571428
+      },
+      {
+        "label": "improved_seed3",
+        "seed": 3,
+        "optimizer": "adam",
+        "model_path": "/kaggle/working/file4_ahcd_improved/improved_seed3/model.keras",
+        "best_epoch": 30,
+        "epochs_run": 42,
+        "train_acc_inference": 0.9888830780982971,
+        "val_acc": 0.971230149269104,
+        "val_loss": 0.1855049878358841,
+        "gap_percentage_points": 1.7652928829193115,
+        "test_evaluated": true,
+        "test_acc": 0.9758928571428571
+      }
+    ]
+  },
+  "paper_reported": {
+    "adam": 0.9666,
+    "nadam": 0.9673
+  },
+  "status": "final_test_complete",
+  "original": {
+    "mean_val_acc": 0.9168320099512736,
+    "mean_test_acc": 0.9261904761904761,
+    "std_test_acc_population": 0.003819122332325467,
+    "seed_test_accs": [
+      0.9208333333333333,
+      0.9282738095238096,
+      0.9294642857142857
+    ]
+  },
+  "improved": {
+    "mean_val_acc": 0.9768518606821696,
+    "mean_test_acc": 0.9788690476190475,
+    "std_test_acc_population": 0.002104484467817098,
+    "seed_test_accs": [
+      0.9803571428571428,
+      0.9803571428571428,
+      0.9758928571428571
+    ]
+  }
+}
