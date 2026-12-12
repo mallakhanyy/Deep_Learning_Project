@@ -1,0 +1,13 @@
+{
+  "label": "search_nadam",
+  "seed": 42,
+  "optimizer": "nadam",
+  "model_path": "/kaggle/working/file3_train/search_nadam/model.keras",
+  "best_epoch": 37,
+  "epochs_run": 49,
+  "train_acc_inference": 0.9944756627082825,
+  "val_acc": 0.9832655191421509,
+  "val_loss": 0.1173802837729454,
+  "gap_percentage_points": 1.1210143566131592,
+  "test_evaluated": false
+}

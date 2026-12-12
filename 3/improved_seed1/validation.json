@@ -1,0 +1,13 @@
+{
+  "label": "improved_seed1",
+  "seed": 1,
+  "optimizer": "nadam",
+  "model_path": "/kaggle/working/file3_train/improved_seed1/model.keras",
+  "best_epoch": 71,
+  "epochs_run": 80,
+  "train_acc_inference": 0.9932157397270203,
+  "val_acc": 0.9791949391365051,
+  "val_loss": 0.12859217822551727,
+  "gap_percentage_points": 1.4020800590515137,
+  "test_evaluated": false
+}
