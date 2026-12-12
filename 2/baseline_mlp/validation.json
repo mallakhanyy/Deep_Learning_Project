@@ -1,0 +1,9 @@
+{
+  "model_path": "/kaggle/working/file2_train/baseline_mlp/selected_mlp.keras",
+  "selected_from": "/kaggle/working/file2_train/baseline_mlp/continuation/best.keras",
+  "train_acc_inference": 0.9382632374763489,
+  "val_acc": 0.8692899346351624,
+  "val_loss": 0.5713449716567993,
+  "gap_percentage_points": 6.897330284118652,
+  "test_evaluated": false
+}

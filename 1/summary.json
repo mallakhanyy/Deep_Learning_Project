@@ -1,0 +1,9 @@
+{
+  "dataset": "AHCD",
+  "seed": 42,
+  "best_epoch": 24,
+  "epochs_run": 30,
+  "val_acc": 0.9250991940498352,
+  "test_acc": 0.9282738095238096,
+  "paper_test_acc": 0.9666
+}

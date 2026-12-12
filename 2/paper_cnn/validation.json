@@ -1,0 +1,10 @@
+{
+  "model_path": "/kaggle/working/file2_train/paper_cnn/model.keras",
+  "best_epoch": 15,
+  "epochs_run": 21,
+  "train_acc_inference": 0.9647218585014343,
+  "val_acc": 0.8629579544067383,
+  "val_loss": 0.5087611675262451,
+  "gap_percentage_points": 10.176390409469604,
+  "test_evaluated": false
+}
